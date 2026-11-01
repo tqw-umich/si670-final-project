@@ -10,7 +10,7 @@ Two candidate tasks, each with a working baseline (sklearn: LogReg / RandomFores
 ## Data
 
 The data files are too big for GitHub, so they are on Google Drive:
-**[Drive link – add here]**
+**https://drive.google.com/drive/folders/14tHav6UIu3kfJNIq19XhuR7Lg_yTIM2n?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto**
 
 Download the zips, unzip them, and pass the folder path to each script.
 
