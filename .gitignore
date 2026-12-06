@@ -1,0 +1,10 @@
+# unzipped raw data (the repo keeps data.zip, CSVs are over the GitHub size limit)
+data/
+__MACOSX/
+
+# Python and OS files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

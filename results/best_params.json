@@ -1,0 +1,48 @@
+{
+  "Logistic regression | with state": {
+    "params": {
+      "clf__C": 0.1
+    },
+    "cv_pr_auc": 0.30948388463649834
+  },
+  "Random forest | with state": {
+    "params": {
+      "clf__max_depth": 16,
+      "clf__max_features": 0.5,
+      "clf__min_samples_leaf": 50
+    },
+    "cv_pr_auc": 0.3064940368429014
+  },
+  "XGBoost | with state": {
+    "params": {
+      "clf__learning_rate": 0.01,
+      "clf__max_depth": 3,
+      "clf__n_estimators": 600,
+      "clf__scale_pos_weight": 1.0
+    },
+    "cv_pr_auc": 0.31109593055703144
+  },
+  "Logistic regression | no state": {
+    "params": {
+      "clf__C": 0.001
+    },
+    "cv_pr_auc": 0.2645836125315415
+  },
+  "Random forest | no state": {
+    "params": {
+      "clf__max_depth": null,
+      "clf__max_features": 0.3,
+      "clf__min_samples_leaf": 50
+    },
+    "cv_pr_auc": 0.2673026437297051
+  },
+  "XGBoost | no state": {
+    "params": {
+      "clf__learning_rate": 0.03,
+      "clf__max_depth": 3,
+      "clf__n_estimators": 150,
+      "clf__scale_pos_weight": 6.86
+    },
+    "cv_pr_auc": 0.2679936007608906
+  }
+}

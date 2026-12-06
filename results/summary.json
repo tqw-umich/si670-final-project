@@ -1,0 +1,31 @@
+{
+  "n_train": 14669,
+  "n_test": 14707,
+  "pos_rate_train": 0.1272752062171927,
+  "pos_rate_test": 0.10335214523696198,
+  "inspected_rate_test": 0.8497994152444415,
+  "n_features_core": 48,
+  "best_model": "XGBoost",
+  "best_rule": "Rule: CMS RBS rules (approx.)",
+  "best_model_pr_auc_ci": [
+    0.22451118282990476,
+    0.26631972204687143
+  ],
+  "pr_auc_diff_ci": [
+    0.033939430701487854,
+    0.07133203183024206
+  ],
+  "cms_qualify_share": 0.13360984565173048,
+  "ij_rate_qualifiers": 0.03307888040712468,
+  "ij_rate_non_qualifiers": 0.11418929524407471,
+  "n_qualifiers": 1965,
+  "n_ij_among_qualifiers": 65,
+  "ij_rate_model_lowest_same_k": 0.0183206106870229,
+  "overlap_low_risk_sets": 0.36743002544529263,
+  "stage1_roc_auc": 0.8013100113220469,
+  "mean_cit_12_24m_train": 5.628809053105188,
+  "mean_cit_12_24m_test": 7.975113891344257,
+  "mean_cit_12m_train": 7.994478151203218,
+  "mean_cit_12m_test": 8.549398245733324,
+  "n_citations": 516323
+}
